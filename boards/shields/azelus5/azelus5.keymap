@@ -98,10 +98,10 @@
 #define DEL_LINE        &kp LG(D)
 #define RENAME          &kp F2
 #define IJ_NAV_TO       &kp LG(T)
-#define DESK_LIGHT      &kp LG(LC(LA(E)))
-#define DOOR            &kp LG(LC(LA(LS(R))))
+#define DESK_LIGHT      &am_macro M
+#define DOOR            &am_macro D
 
-#define LOCK_SCREEN     &kp LG(LA(LC(LS(L))))
+#define LOCK_SCREEN     &am_macro L
 
 // OneNote Shortcuts
 #define ON_PEN          &kp LG(LS(P))
@@ -150,11 +150,11 @@
 
         base2 {
             bindings = <
-                                  ____                                                       ____
- ____    ____          ____       ____        ____      ____                          ____   ____   ____   ____   ____    ____
- ____    ____          ON_MARKER  ON_ERASER   ON_PEN    ____                          ____   ____   ____   ____   ____    ____
- ____    ____          ____       ON_TEXT     ON_LASSO  ____                          ____   ____   ____   ____   ____    ____
-                       ____       ____        ____      ____   &to ENDEU      ____   ____   ____   ____   ____
+                                              ____                                               ____
+ ____    ____          ____       ____        ____       ____                             ____   ____   ____   ____   ____    ____
+ ____    &to ENDEU     ON_MARKER  ON_ERASER   ON_PEN     ____                             ____   ____   ____   ____   ____    ____
+ ____    ____          ____       ON_TEXT     ON_LASSO   ____                             ____   ____   ____   ____   ____    ____
+                       ____       ____        &to ENDEU  &to ENDEU  &to ENDEU      ____   ____   ____   ____   ____
             >;
             display-name = "Drawing";
         };
@@ -357,6 +357,18 @@ xxxx   &kp DE_TILDE_M   &kp DE_PLUS     &kp DE_LBKT_M     &kp DE_RBKT_M    &kp D
                     = <&macro_tap &kp ESC &kp DE_COLON &kp X>
                     ;
             };
+
+            am_macro: x_AllMod_Macro {
+                compatible = "zmk,behavior-macro-one-param";
+                #binding-cells = <1>;
+                bindings
+                    = <&macro_press &kp LGUI &kp LALT &kp LCTL &kp LSFT>
+                    , <&macro_param_1to1>
+                    , <&macro_tap &kp MACRO_PLACEHOLDER>
+                    , <&macro_release &kp LGUI &kp LALT &kp LCTL &kp LSFT>
+                    ;
+            };
+
     };
 
 
