@@ -358,6 +358,9 @@ xxxx   &kp DE_TILDE_M   &kp DE_PLUS     &kp DE_LBKT_M     &kp DE_RBKT_M    &kp D
                     ;
             };
 
+            /* Parametrized macro for triggering custom macOS shortcuts (shortcuts.app).
+            Main benefit over regular key-presses: they don't repeat.
+            */
             am_macro: x_AllMod_Macro {
                 compatible = "zmk,behavior-macro-one-param";
                 #binding-cells = <1>;
@@ -381,66 +384,6 @@ xxxx   &kp DE_TILDE_M   &kp DE_PLUS     &kp DE_LBKT_M     &kp DE_RBKT_M    &kp D
         };
     };
     */
-
-    physical_layout0: default_layout {
-        compatible = "zmk,physical-layout";
-        display-name = "Physical Layout";
-        transform = <&matrix_transform0>;
-        kscan = <&kscan0>;
-        keys =  <&key_physical_attrs 100 100  400    40      1000     700   450>
-               ,<&key_physical_attrs 100 100  900    40    (-1000)    700   450>
-
-               ,<&key_physical_attrs 100 100    0    170     1000     700   450>
-               ,<&key_physical_attrs 100 100  100    160     1000     700   450>
-               ,<&key_physical_attrs 100 100  200    120     1000     700   450>
-               ,<&key_physical_attrs 100 100  300    100     1000     700   450>
-               ,<&key_physical_attrs 100 100  400    140     1000     700   450>
-               ,<&key_physical_attrs 100 100  500    150     1000     700   450>
-               ,<&key_physical_attrs 100 100  800    150   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100  900    140   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1000    100   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1100    120   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1200    160   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1300    170   (-1000)    700   450>
-
-               ,<&key_physical_attrs 100 100    0    270     1000     700   450>
-               ,<&key_physical_attrs 100 100  100    260     1000     700   450>
-               ,<&key_physical_attrs 100 100  200    220     1000     700   450>
-               ,<&key_physical_attrs 100 100  300    200     1000     700   450>
-               ,<&key_physical_attrs 100 100  400    240     1000     700   450>
-               ,<&key_physical_attrs 100 100  500    250     1000     700   450>
-               ,<&key_physical_attrs 100 100  800    250   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100  900    240   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1000    200   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1100    220   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1200    260   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1300    270   (-1000)    700   450>
-
-               ,<&key_physical_attrs 100 100    0    370     1000     700   450>
-               ,<&key_physical_attrs 100 100  100    360     1000     700   450>
-               ,<&key_physical_attrs 100 100  200    320     1000     700   450>
-               ,<&key_physical_attrs 100 100  300    300     1000     700   450>
-               ,<&key_physical_attrs 100 100  400    340     1000     700   450>
-               ,<&key_physical_attrs 100 100  500    350     1000     700   450>
-               ,<&key_physical_attrs 100 100  800    350   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100  900    340   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1000    300   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1100    320   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1200    360   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1300    370   (-1000)    700   450>
-
-               ,<&key_physical_attrs 100 100  200    430     1000     700   450>
-               ,<&key_physical_attrs 100 100  300    410     1000     700   450>
-               ,<&key_physical_attrs 100 100  400    480     1000     700   450>
-               ,<&key_physical_attrs 100 100  500    480     1000     700   450>
-               ,<&key_physical_attrs 100 100  600    480     1000     700   450>
-               ,<&key_physical_attrs 100 100  700    480   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100  800    480   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100  900    480   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1000    410   (-1000)    700   450>
-               ,<&key_physical_attrs 100 100 1100    430   (-1000)    700   450>
-            ;
-        };
 
 
 };
