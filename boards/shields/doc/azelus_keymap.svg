@@ -1,0 +1,6143 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="836"
+   height="3120"
+   viewBox="0 0 836 3120"
+   class="keymap"
+   version="1.1"
+   id="svg493"
+   sodipodi:docname="my_keymap(2).svg"
+   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs493" />
+  <sodipodi:namedview
+     id="namedview493"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.64"
+     inkscape:cx="201.5625"
+     inkscape:cy="828.90625"
+     inkscape:window-width="2560"
+     inkscape:window-height="1382"
+     inkscape:window-x="0"
+     inkscape:window-y="480"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg493" />
+  <style
+     id="style1">/* inherit to force styles through use tags */
+svg path {
+    fill: inherit;
+}
+
+/* font and background color specifications */
+svg.keymap {
+    font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace;
+    font-size: 14px;
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+    fill: #24292e;
+}
+
+/* default key styling */
+rect.key {
+    fill: #f6f8fa;
+}
+
+rect.key, rect.combo {
+    stroke: #c9cccf;
+    stroke-width: 1;
+}
+
+/* default key side styling, only used is draw_key_sides is set */
+rect.side {
+    filter: brightness(90%);
+}
+
+/* color accent for combo boxes */
+rect.combo, rect.combo-separate {
+    fill: #cdf;
+}
+
+/* color accent for held keys */
+rect.held, rect.combo.held {
+    fill: #fdd;
+}
+
+/* color accent for ghost (optional) keys */
+rect.ghost, rect.combo.ghost {
+    stroke-dasharray: 4, 4;
+    stroke-width: 2;
+}
+
+text {
+    text-anchor: middle;
+    dominant-baseline: middle;
+}
+
+/* styling for layer labels */
+text.label {
+    font-weight: bold;
+    text-anchor: start;
+    stroke: white;
+    stroke-width: 4;
+    paint-order: stroke;
+}
+
+/* styling for optional footer */
+text.footer {
+    text-anchor: end;
+    dominant-baseline: auto;
+    stroke: white;
+    stroke-width: 4;
+    paint-order: stroke;
+}
+
+/* styling for combo tap, and key non-tap label text */
+text.combo, text.hold, text.shifted, text.left, text.right, text.tl, text.tr, text.bl, text.br {
+    font-size: 11px;
+}
+
+text.hold, text.bl, text.br {
+    text-anchor: middle;
+    dominant-baseline: auto;
+}
+
+text.shifted, text.tl, text.tr {
+    text-anchor: middle;
+    dominant-baseline: hanging;
+}
+
+text.left, text.tl, text.bl {
+    text-anchor: start;
+}
+
+text.right, text.tr, text.br {
+    text-anchor: end;
+}
+
+text.layer-activator {
+    text-decoration: underline;
+}
+
+/* styling for hold/shifted label text in combo box */
+text.combo.hold, text.combo.shifted, text.combo.left, text.combo.right {
+    font-size: 8px;
+}
+
+/* lighter symbol for transparent keys */
+text.trans {
+    fill: #7b7e81;
+}
+
+/* styling for combo dendrons */
+path.combo {
+    stroke-width: 1;
+    stroke: gray;
+    fill: none;
+}
+
+/* Start Tabler Icons Cleanup */
+/* cannot use height/width with glyphs */
+.icon-tabler &gt; path {
+    fill: inherit;
+    stroke: inherit;
+    stroke-width: 2;
+}
+/* hide tabler's default box */
+.icon-tabler &gt; path[stroke=&quot;none&quot;][fill=&quot;none&quot;] {
+    visibility: hidden;
+}
+/* End Tabler Icons Cleanup */
+
+@media (prefers-color-scheme: dark) {
+svg.keymap { fill: #d1d6db; }
+rect.key { fill: #3f4750; }
+rect.key, rect.combo { stroke: #60666c; }
+rect.combo, rect.combo-separate { fill: #1f3d7a; }
+rect.held, rect.combo.held { fill: #854747; }
+text.label, text.footer { stroke: black; }
+text.trans { fill: #7e8184; }
+path.combo { stroke: #7f7f7f; }
+
+}</style>
+  <g
+     transform="translate(30, 0)"
+     class="layer-EnDeu"
+     id="g68">
+    <text
+       x="0"
+       y="28"
+       class="label"
+       id="EnDeu">EnDeu:</text>
+    <g
+       transform="translate(0, 56)"
+       id="g67">
+      <g
+         transform="translate(285, 32) rotate(10.0)"
+         class="key keypos-0"
+         id="g2">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect1" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text1">ESC</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text2"><tspan
+             style="font-size: 64%"
+             id="tspan1">VOICE COMM…</tspan></text>
+      </g>
+      <g
+         transform="translate(491, 32) rotate(-10.0)"
+         class="key keypos-1"
+         id="g3">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect2" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text3">/</text>
+      </g>
+      <g
+         transform="translate(52, 65) rotate(10.0)"
+         class="key keypos-2"
+         id="g4">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect3" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text4">;</text>
+      </g>
+      <g
+         transform="translate(108, 69) rotate(10.0)"
+         class="key keypos-3"
+         id="g5">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect4" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text5">Q</text>
+      </g>
+      <g
+         transform="translate(167, 57) rotate(10.0)"
+         class="key keypos-4"
+         id="g6">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect5" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text6">Ä</text>
+      </g>
+      <g
+         transform="translate(224, 56) rotate(10.0)"
+         class="key keypos-5"
+         id="g7">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect6" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text7">O</text>
+      </g>
+      <g
+         transform="translate(275, 88) rotate(10.0)"
+         class="key keypos-6"
+         id="g8">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect7" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text8">U</text>
+      </g>
+      <g
+         transform="translate(330, 103) rotate(10.0)"
+         class="key keypos-7"
+         id="g9">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect8" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text9"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan8">DE</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan9">Y</tspan></text>
+      </g>
+      <g
+         transform="translate(446, 103) rotate(-10.0)"
+         class="key keypos-8"
+         id="g10">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect9" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text10">V</text>
+      </g>
+      <g
+         transform="translate(501, 88) rotate(-10.0)"
+         class="key keypos-9"
+         id="g11">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect10" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text11">D</text>
+      </g>
+      <g
+         transform="translate(552, 56) rotate(-10.0)"
+         class="key keypos-10"
+         id="g12">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect11" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text12">C</text>
+      </g>
+      <g
+         transform="translate(609, 57) rotate(-10.0)"
+         class="key keypos-11"
+         id="g13">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect12" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text13">L</text>
+      </g>
+      <g
+         transform="translate(668, 69) rotate(-10.0)"
+         class="key keypos-12"
+         id="g14">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect13" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text14">F</text>
+      </g>
+      <g
+         transform="translate(724, 65) rotate(-10.0)"
+         class="key keypos-13"
+         id="g15">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect14" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text15">J</text>
+      </g>
+      <g
+         transform="translate(42, 120) rotate(10.0)"
+         class="key keypos-14"
+         id="g17">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect15" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text16">TAB</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text17"><tspan
+             style="font-size: 88%"
+             id="tspan16">DE GRAVE</tspan></text>
+      </g>
+      <g
+         transform="translate(98, 125) rotate(10.0)"
+         class="key keypos-15"
+         id="g19">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect17" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text18">H</text>
+        <a
+           href="#Shortcuts"
+           id="a19">
+          <text
+             x="0"
+             y="24"
+             class="key hold layer-activator"
+             id="text19"><tspan
+               style="font-size: 78%"
+               id="tspan18">Shortcuts</tspan></text>
+        </a>
+      </g>
+      <g
+         transform="translate(157, 112) rotate(10.0)"
+         class="key keypos-16"
+         id="g21">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect19" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text20">A</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text21">LCTRL</text>
+      </g>
+      <g
+         transform="translate(214, 111) rotate(10.0)"
+         class="key keypos-17"
+         id="g23">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect21" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text22">E</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text23">LALT</text>
+      </g>
+      <g
+         transform="translate(266, 143) rotate(10.0)"
+         class="key keypos-18"
+         id="g25">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect23" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text24">I</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text25">LGUI</text>
+      </g>
+      <g
+         transform="translate(320, 158) rotate(10.0)"
+         class="key keypos-19"
+         id="g26">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect25" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text26">.</text>
+      </g>
+      <g
+         transform="translate(456, 158) rotate(-10.0)"
+         class="key keypos-20"
+         id="g27">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect26" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text27">G</text>
+      </g>
+      <g
+         transform="translate(510, 143) rotate(-10.0)"
+         class="key keypos-21"
+         id="g29">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect27" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text28">T</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text29">LGUI</text>
+      </g>
+      <g
+         transform="translate(562, 111) rotate(-10.0)"
+         class="key keypos-22"
+         id="g31">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect29" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text30">N</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text31">LALT</text>
+      </g>
+      <g
+         transform="translate(619, 112) rotate(-10.0)"
+         class="key keypos-23"
+         id="g33">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect31" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text32">R</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text33">LCTRL</text>
+      </g>
+      <g
+         transform="translate(678, 125) rotate(-10.0)"
+         class="key keypos-24"
+         id="g34">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect33" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text34">S</text>
+      </g>
+      <g
+         transform="translate(734, 120) rotate(-10.0)"
+         class="key keypos-25"
+         id="g35">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect34" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text35"><tspan
+             style="font-size: 78%"
+             id="tspan34">BACKSPACE</tspan></text>
+      </g>
+      <g
+         transform="translate(32, 176) rotate(10.0)"
+         class="key keypos-26"
+         id="g36">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect35" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text36">'</text>
+      </g>
+      <g
+         transform="translate(89, 180) rotate(10.0)"
+         class="key keypos-27"
+         id="g37">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect36" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text37">K</text>
+      </g>
+      <g
+         transform="translate(148, 167) rotate(10.0)"
+         class="key keypos-28"
+         id="g38">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect37" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text38">X</text>
+      </g>
+      <g
+         transform="translate(205, 166) rotate(10.0)"
+         class="key keypos-29"
+         id="g39">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect38" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text39">,</text>
+      </g>
+      <g
+         transform="translate(256, 198) rotate(10.0)"
+         class="key keypos-30"
+         id="g40">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect39" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text40">Ü</text>
+      </g>
+      <g
+         transform="translate(310, 213) rotate(10.0)"
+         class="key keypos-31"
+         id="g41">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect40" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text41">Ö</text>
+      </g>
+      <g
+         transform="translate(466, 213) rotate(-10.0)"
+         class="key keypos-32"
+         id="g42">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect41" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text42">B</text>
+      </g>
+      <g
+         transform="translate(520, 198) rotate(-10.0)"
+         class="key keypos-33"
+         id="g43">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect42" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text43">P</text>
+      </g>
+      <g
+         transform="translate(571, 166) rotate(-10.0)"
+         class="key keypos-34"
+         id="g44">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect43" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text44">M</text>
+      </g>
+      <g
+         transform="translate(628, 167) rotate(-10.0)"
+         class="key keypos-35"
+         id="g45">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect44" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text45">W</text>
+      </g>
+      <g
+         transform="translate(687, 180) rotate(-10.0)"
+         class="key keypos-36"
+         id="g46">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect45" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text46"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan45">DE</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan46">Z</tspan></text>
+      </g>
+      <g
+         transform="translate(744, 176) rotate(-10.0)"
+         class="key keypos-37"
+         id="g47">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect46" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text47">ß</text>
+      </g>
+      <g
+         transform="translate(137, 228) rotate(10.0)"
+         class="key keypos-38"
+         id="g49">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect47" />
+        <a
+           href="#Playground"
+           id="a48">
+          <text
+             x="0"
+             y="0"
+             class="key tap layer-activator"
+             id="text48"><tspan
+               style="font-size: 70%"
+               id="tspan47">Playground</tspan></text>
+        </a>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text49">toggle</text>
+      </g>
+      <g
+         transform="translate(194, 227) rotate(10.0)"
+         class="key keypos-39"
+         id="g50">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect49" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text50">DEL</text>
+      </g>
+      <g
+         transform="translate(242, 275) rotate(10.0)"
+         class="key keypos-40"
+         id="g51">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect50" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text51">LGUI</text>
+      </g>
+      <g
+         transform="translate(297, 285) rotate(10.0)"
+         class="key keypos-41"
+         id="g52">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect51" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text52">LSHFT</text>
+      </g>
+      <g
+         transform="translate(353, 295) rotate(10.0)"
+         class="key keypos-42"
+         id="g53">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect52" />
+        <a
+           href="#Symbols"
+           id="a53">
+          <text
+             x="0"
+             y="0"
+             class="key tap layer-activator"
+             id="text53">Symbols</text>
+        </a>
+      </g>
+      <g
+         transform="translate(423, 295) rotate(-10.0)"
+         class="key keypos-43"
+         id="g54">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect53" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text54">RET</text>
+      </g>
+      <g
+         transform="translate(478, 285) rotate(-10.0)"
+         class="key keypos-44"
+         id="g56">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect54" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text55">SPACE</text>
+        <a
+           href="#Navigation"
+           id="a56">
+          <text
+             x="0"
+             y="24"
+             class="key hold layer-activator"
+             id="text56"><tspan
+               style="font-size: 70%"
+               id="tspan55">Navigation</tspan></text>
+        </a>
+      </g>
+      <g
+         transform="translate(534, 275) rotate(-10.0)"
+         class="key keypos-45"
+         id="g57">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect56" />
+      </g>
+      <g
+         transform="translate(582, 227) rotate(-10.0)"
+         class="key keypos-46"
+         id="g58">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect57" />
+        <a
+           href="#Root"
+           id="a57">
+          <text
+             x="0"
+             y="0"
+             class="key tap layer-activator"
+             id="text57">Root</text>
+        </a>
+      </g>
+      <g
+         transform="translate(639, 228) rotate(-10.0)"
+         class="key keypos-47"
+         id="g59">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect58" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text58"><tspan
+             style="font-size: 64%"
+             id="tspan58">&amp;switch_an…</tspan></text>
+      </g>
+      <g
+         class="combo combopos-0"
+         id="g60">
+        <rect
+           rx="6"
+           ry="6"
+           x="512"
+           y="59"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect59" />
+        <text
+           x="526"
+           y="72"
+           class="combo tap"
+           id="text59"><tspan
+             style="font-size: 64%"
+             id="tspan59">&amp;bullet_po…</tspan></text>
+      </g>
+      <g
+         class="combo combopos-1"
+         id="g61">
+        <rect
+           rx="6"
+           ry="6"
+           x="566"
+           y="43"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect60" />
+        <text
+           x="580"
+           y="56"
+           class="combo tap"
+           id="text61"><tspan
+             x="580"
+             dy="-0.6em"
+             id="tspan60">DE</tspan><tspan
+             x="580"
+             dy="1.2em"
+             id="tspan61">MINUS</tspan></text>
+      </g>
+      <g
+         class="combo combopos-2"
+         id="g62">
+        <rect
+           rx="6"
+           ry="6"
+           x="586"
+           y="154"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect61" />
+        <text
+           x="600"
+           y="167"
+           class="combo tap"
+           id="text62"><tspan
+             style="font-size: 70%"
+             id="tspan62">UNDERSCORE</tspan></text>
+      </g>
+      <g
+         class="combo combopos-3"
+         id="g63">
+        <rect
+           rx="6"
+           ry="6"
+           x="236"
+           y="59"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect62" />
+        <text
+           x="250"
+           y="72"
+           class="combo tap"
+           id="text63">&amp;vim_x</text>
+      </g>
+      <g
+         class="combo combopos-4"
+         id="g64">
+        <rect
+           rx="6"
+           ry="6"
+           x="104"
+           y="161"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect63" />
+        <text
+           x="118"
+           y="174"
+           class="combo tap"
+           id="text64">Gui+X</text>
+      </g>
+      <g
+         class="combo combopos-5"
+         id="g65">
+        <rect
+           rx="6"
+           ry="6"
+           x="162"
+           y="154"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect64" />
+        <text
+           x="176"
+           y="167"
+           class="combo tap"
+           id="text65">Gui+C</text>
+      </g>
+      <g
+         class="combo combopos-6"
+         id="g66">
+        <rect
+           rx="6"
+           ry="6"
+           x="216"
+           y="169"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect65" />
+        <text
+           x="230"
+           y="182"
+           class="combo tap"
+           id="text66">Gui+V</text>
+      </g>
+    </g>
+  </g>
+  <g
+     transform="translate(30, 383)"
+     class="layer-Playground"
+     id="g125">
+    <text
+       x="0"
+       y="28"
+       class="label"
+       id="Playground">Playground:</text>
+    <g
+       transform="translate(0, 56)"
+       id="g124">
+      <g
+         transform="translate(285, 32) rotate(10.0)"
+         class="key trans keypos-0"
+         id="g69">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect68" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text68">▽</text>
+      </g>
+      <g
+         transform="translate(491, 32) rotate(-10.0)"
+         class="key trans keypos-1"
+         id="g70">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect69" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text69">▽</text>
+      </g>
+      <g
+         transform="translate(52, 65) rotate(10.0)"
+         class="key trans keypos-2"
+         id="g71">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect70" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text70">▽</text>
+      </g>
+      <g
+         transform="translate(108, 69) rotate(10.0)"
+         class="key trans keypos-3"
+         id="g72">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect71" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text71">▽</text>
+      </g>
+      <g
+         transform="translate(167, 57) rotate(10.0)"
+         class="key trans keypos-4"
+         id="g73">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect72" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text72">▽</text>
+      </g>
+      <g
+         transform="translate(224, 56) rotate(10.0)"
+         class="key trans keypos-5"
+         id="g74">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect73" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text73">▽</text>
+      </g>
+      <g
+         transform="translate(275, 88) rotate(10.0)"
+         class="key trans keypos-6"
+         id="g75">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect74" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text74">▽</text>
+      </g>
+      <g
+         transform="translate(330, 103) rotate(10.0)"
+         class="key trans keypos-7"
+         id="g76">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect75" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text75">▽</text>
+      </g>
+      <g
+         transform="translate(446, 103) rotate(-10.0)"
+         class="key trans keypos-8"
+         id="g77">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect76" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text76">▽</text>
+      </g>
+      <g
+         transform="translate(501, 88) rotate(-10.0)"
+         class="key trans keypos-9"
+         id="g78">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect77" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text77">▽</text>
+      </g>
+      <g
+         transform="translate(552, 56) rotate(-10.0)"
+         class="key trans keypos-10"
+         id="g79">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect78" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text78">▽</text>
+      </g>
+      <g
+         transform="translate(609, 57) rotate(-10.0)"
+         class="key trans keypos-11"
+         id="g80">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect79" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text79">▽</text>
+      </g>
+      <g
+         transform="translate(668, 69) rotate(-10.0)"
+         class="key trans keypos-12"
+         id="g81">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect80" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text80">▽</text>
+      </g>
+      <g
+         transform="translate(724, 65) rotate(-10.0)"
+         class="key trans keypos-13"
+         id="g82">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect81" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text81">▽</text>
+      </g>
+      <g
+         transform="translate(42, 120) rotate(10.0)"
+         class="key trans keypos-14"
+         id="g83">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect82" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text82">▽</text>
+      </g>
+      <g
+         transform="translate(98, 125) rotate(10.0)"
+         class="key trans keypos-15"
+         id="g84">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect83" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text83">▽</text>
+      </g>
+      <g
+         transform="translate(157, 112) rotate(10.0)"
+         class="key trans keypos-16"
+         id="g85">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect84" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text84">▽</text>
+      </g>
+      <g
+         transform="translate(214, 111) rotate(10.0)"
+         class="key trans keypos-17"
+         id="g86">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect85" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text85">▽</text>
+      </g>
+      <g
+         transform="translate(266, 143) rotate(10.0)"
+         class="key trans keypos-18"
+         id="g87">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect86" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text86">▽</text>
+      </g>
+      <g
+         transform="translate(320, 158) rotate(10.0)"
+         class="key trans keypos-19"
+         id="g88">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect87" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text87">▽</text>
+      </g>
+      <g
+         transform="translate(456, 158) rotate(-10.0)"
+         class="key trans keypos-20"
+         id="g89">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect88" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text88">▽</text>
+      </g>
+      <g
+         transform="translate(510, 143) rotate(-10.0)"
+         class="key trans keypos-21"
+         id="g90">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect89" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text89">▽</text>
+      </g>
+      <g
+         transform="translate(562, 111) rotate(-10.0)"
+         class="key trans keypos-22"
+         id="g91">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect90" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text90">▽</text>
+      </g>
+      <g
+         transform="translate(619, 112) rotate(-10.0)"
+         class="key trans keypos-23"
+         id="g92">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect91" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text91">▽</text>
+      </g>
+      <g
+         transform="translate(678, 125) rotate(-10.0)"
+         class="key trans keypos-24"
+         id="g93">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect92" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text92">▽</text>
+      </g>
+      <g
+         transform="translate(734, 120) rotate(-10.0)"
+         class="key trans keypos-25"
+         id="g94">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect93" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text93">▽</text>
+      </g>
+      <g
+         transform="translate(32, 176) rotate(10.0)"
+         class="key trans keypos-26"
+         id="g95">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect94" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text94">▽</text>
+      </g>
+      <g
+         transform="translate(89, 180) rotate(10.0)"
+         class="key trans keypos-27"
+         id="g96">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect95" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text95">▽</text>
+      </g>
+      <g
+         transform="translate(148, 167) rotate(10.0)"
+         class="key trans keypos-28"
+         id="g97">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect96" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text96">▽</text>
+      </g>
+      <g
+         transform="translate(205, 166) rotate(10.0)"
+         class="key trans keypos-29"
+         id="g98">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect97" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text97">▽</text>
+      </g>
+      <g
+         transform="translate(256, 198) rotate(10.0)"
+         class="key trans keypos-30"
+         id="g99">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect98" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text98">▽</text>
+      </g>
+      <g
+         transform="translate(310, 213) rotate(10.0)"
+         class="key trans keypos-31"
+         id="g100">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect99" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text99">▽</text>
+      </g>
+      <g
+         transform="translate(466, 213) rotate(-10.0)"
+         class="key trans keypos-32"
+         id="g101">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect100" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text100">▽</text>
+      </g>
+      <g
+         transform="translate(520, 198) rotate(-10.0)"
+         class="key trans keypos-33"
+         id="g102">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect101" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text101">▽</text>
+      </g>
+      <g
+         transform="translate(571, 166) rotate(-10.0)"
+         class="key trans keypos-34"
+         id="g103">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect102" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text102">▽</text>
+      </g>
+      <g
+         transform="translate(628, 167) rotate(-10.0)"
+         class="key trans keypos-35"
+         id="g104">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect103" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text103">▽</text>
+      </g>
+      <g
+         transform="translate(687, 180) rotate(-10.0)"
+         class="key trans keypos-36"
+         id="g105">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect104" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text104">▽</text>
+      </g>
+      <g
+         transform="translate(744, 176) rotate(-10.0)"
+         class="key trans keypos-37"
+         id="g106">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect105" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text105">▽</text>
+      </g>
+      <g
+         transform="translate(137, 228) rotate(10.0)"
+         class="key trans keypos-38"
+         id="g107">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect106" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text106">▽</text>
+      </g>
+      <g
+         transform="translate(194, 227) rotate(10.0)"
+         class="key trans keypos-39"
+         id="g108">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect107" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text107">▽</text>
+      </g>
+      <g
+         transform="translate(242, 275) rotate(10.0)"
+         class="key trans keypos-40"
+         id="g109">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect108" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text108">▽</text>
+      </g>
+      <g
+         transform="translate(297, 285) rotate(10.0)"
+         class="key trans keypos-41"
+         id="g110">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect109" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text109">▽</text>
+      </g>
+      <g
+         transform="translate(353, 295) rotate(10.0)"
+         class="key trans keypos-42"
+         id="g111">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect110" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text110">▽</text>
+      </g>
+      <g
+         transform="translate(423, 295) rotate(-10.0)"
+         class="key trans keypos-43"
+         id="g112">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect111" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text111">▽</text>
+      </g>
+      <g
+         transform="translate(478, 285) rotate(-10.0)"
+         class="key trans keypos-44"
+         id="g113">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect112" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text112">▽</text>
+      </g>
+      <g
+         transform="translate(534, 275) rotate(-10.0)"
+         class="key trans keypos-45"
+         id="g114">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect113" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text113">▽</text>
+      </g>
+      <g
+         transform="translate(582, 227) rotate(-10.0)"
+         class="key trans keypos-46"
+         id="g115">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect114" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text114">▽</text>
+      </g>
+      <g
+         transform="translate(639, 228) rotate(-10.0)"
+         class="key trans keypos-47"
+         id="g116">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect115" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text115">▽</text>
+      </g>
+      <g
+         class="combo combopos-0"
+         id="g117">
+        <rect
+           rx="6"
+           ry="6"
+           x="512"
+           y="59"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect116" />
+        <text
+           x="526"
+           y="72"
+           class="combo tap"
+           id="text116"><tspan
+             style="font-size: 64%"
+             id="tspan116">&amp;bullet_po…</tspan></text>
+      </g>
+      <g
+         class="combo combopos-1"
+         id="g118">
+        <rect
+           rx="6"
+           ry="6"
+           x="566"
+           y="43"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect117" />
+        <text
+           x="580"
+           y="56"
+           class="combo tap"
+           id="text118"><tspan
+             x="580"
+             dy="-0.6em"
+             id="tspan117">DE</tspan><tspan
+             x="580"
+             dy="1.2em"
+             id="tspan118">MINUS</tspan></text>
+      </g>
+      <g
+         class="combo combopos-2"
+         id="g119">
+        <rect
+           rx="6"
+           ry="6"
+           x="586"
+           y="154"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect118" />
+        <text
+           x="600"
+           y="167"
+           class="combo tap"
+           id="text119"><tspan
+             style="font-size: 70%"
+             id="tspan119">UNDERSCORE</tspan></text>
+      </g>
+      <g
+         class="combo combopos-3"
+         id="g120">
+        <rect
+           rx="6"
+           ry="6"
+           x="236"
+           y="59"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect119" />
+        <text
+           x="250"
+           y="72"
+           class="combo tap"
+           id="text120">&amp;vim_x</text>
+      </g>
+      <g
+         class="combo combopos-4"
+         id="g121">
+        <rect
+           rx="6"
+           ry="6"
+           x="104"
+           y="161"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect120" />
+        <text
+           x="118"
+           y="174"
+           class="combo tap"
+           id="text121">Gui+X</text>
+      </g>
+      <g
+         class="combo combopos-5"
+         id="g122">
+        <rect
+           rx="6"
+           ry="6"
+           x="162"
+           y="154"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect121" />
+        <text
+           x="176"
+           y="167"
+           class="combo tap"
+           id="text122">Gui+C</text>
+      </g>
+      <g
+         class="combo combopos-6"
+         id="g123">
+        <rect
+           rx="6"
+           ry="6"
+           x="216"
+           y="169"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect122" />
+        <text
+           x="230"
+           y="182"
+           class="combo tap"
+           id="text123">Gui+V</text>
+      </g>
+    </g>
+  </g>
+  <g
+     transform="translate(30, 766)"
+     class="layer-Symbols"
+     id="g179">
+    <text
+       x="0"
+       y="28"
+       class="label"
+       id="Symbols">Symbols:</text>
+    <g
+       transform="translate(0, 56)"
+       id="g178">
+      <g
+         transform="translate(285, 32) rotate(10.0)"
+         class="key keypos-0"
+         id="g127">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect125" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text127"><tspan
+             x="0"
+             dy="-1.2em"
+             id="tspan125">DE</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan126">PIPE</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan127">M</tspan></text>
+      </g>
+      <g
+         transform="translate(491, 32) rotate(-10.0)"
+         class="key trans keypos-1"
+         id="g128">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect127" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text128">▽</text>
+      </g>
+      <g
+         transform="translate(52, 65) rotate(10.0)"
+         class="key keypos-2"
+         id="g129">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect128" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text129">&amp;</text>
+      </g>
+      <g
+         transform="translate(108, 69) rotate(10.0)"
+         class="key keypos-3"
+         id="g130">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect129" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text130">@</text>
+      </g>
+      <g
+         transform="translate(167, 57) rotate(10.0)"
+         class="key keypos-4"
+         id="g131">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect130" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text131">&quot;</text>
+      </g>
+      <g
+         transform="translate(224, 56) rotate(10.0)"
+         class="key keypos-5"
+         id="g132">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect131" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text132">$</text>
+      </g>
+      <g
+         transform="translate(275, 88) rotate(10.0)"
+         class="key keypos-6"
+         id="g133">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect132" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text133">{</text>
+      </g>
+      <g
+         transform="translate(330, 103) rotate(10.0)"
+         class="key keypos-7"
+         id="g134">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect133" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text134">}</text>
+      </g>
+      <g
+         transform="translate(446, 103) rotate(-10.0)"
+         class="key keypos-8"
+         id="g135">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect134" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text135">*</text>
+      </g>
+      <g
+         transform="translate(501, 88) rotate(-10.0)"
+         class="key keypos-9"
+         id="g136">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect135" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text136">7</text>
+      </g>
+      <g
+         transform="translate(552, 56) rotate(-10.0)"
+         class="key keypos-10"
+         id="g137">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect136" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text137">8</text>
+      </g>
+      <g
+         transform="translate(609, 57) rotate(-10.0)"
+         class="key keypos-11"
+         id="g138">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect137" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text138">9</text>
+      </g>
+      <g
+         transform="translate(668, 69) rotate(-10.0)"
+         class="key keypos-12"
+         id="g139">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect138" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text139">+</text>
+      </g>
+      <g
+         transform="translate(724, 65) rotate(-10.0)"
+         class="key keypos-13"
+         id="g140">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect139" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text140">~</text>
+      </g>
+      <g
+         transform="translate(42, 120) rotate(10.0)"
+         class="key keypos-14"
+         id="g141">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect140" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text141">#</text>
+      </g>
+      <g
+         transform="translate(98, 125) rotate(10.0)"
+         class="key keypos-15"
+         id="g142">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect141" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text142">!</text>
+      </g>
+      <g
+         transform="translate(157, 112) rotate(10.0)"
+         class="key keypos-16"
+         id="g143">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect142" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text143">=</text>
+      </g>
+      <g
+         transform="translate(214, 111) rotate(10.0)"
+         class="key keypos-17"
+         id="g144">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect143" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text144">0</text>
+      </g>
+      <g
+         transform="translate(266, 143) rotate(10.0)"
+         class="key keypos-18"
+         id="g145">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect144" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text145">(</text>
+      </g>
+      <g
+         transform="translate(320, 158) rotate(10.0)"
+         class="key keypos-19"
+         id="g146">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect145" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text146">)</text>
+      </g>
+      <g
+         transform="translate(456, 158) rotate(-10.0)"
+         class="key keypos-20"
+         id="g147">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect146" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text147">,</text>
+      </g>
+      <g
+         transform="translate(510, 143) rotate(-10.0)"
+         class="key keypos-21"
+         id="g148">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect147" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text148">4</text>
+      </g>
+      <g
+         transform="translate(562, 111) rotate(-10.0)"
+         class="key keypos-22"
+         id="g149">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect148" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text149">5</text>
+      </g>
+      <g
+         transform="translate(619, 112) rotate(-10.0)"
+         class="key keypos-23"
+         id="g150">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect149" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text150">6</text>
+      </g>
+      <g
+         transform="translate(678, 125) rotate(-10.0)"
+         class="key keypos-24"
+         id="g151">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect150" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text151">.</text>
+      </g>
+      <g
+         transform="translate(734, 120) rotate(-10.0)"
+         class="key trans keypos-25"
+         id="g152">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect151" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text152">▽</text>
+      </g>
+      <g
+         transform="translate(32, 176) rotate(10.0)"
+         class="key keypos-26"
+         id="g153">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect152" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text153">€</text>
+      </g>
+      <g
+         transform="translate(89, 180) rotate(10.0)"
+         class="key keypos-27"
+         id="g154">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect153" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text154">?</text>
+      </g>
+      <g
+         transform="translate(148, 167) rotate(10.0)"
+         class="key keypos-28"
+         id="g155">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect154" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text155">&lt;</text>
+      </g>
+      <g
+         transform="translate(205, 166) rotate(10.0)"
+         class="key keypos-29"
+         id="g156">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect155" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text156">&gt;</text>
+      </g>
+      <g
+         transform="translate(256, 198) rotate(10.0)"
+         class="key keypos-30"
+         id="g157">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect156" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text157">[</text>
+      </g>
+      <g
+         transform="translate(310, 213) rotate(10.0)"
+         class="key keypos-31"
+         id="g158">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect157" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text158">]</text>
+      </g>
+      <g
+         transform="translate(466, 213) rotate(-10.0)"
+         class="key keypos-32"
+         id="g159">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect158" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text159">\</text>
+      </g>
+      <g
+         transform="translate(520, 198) rotate(-10.0)"
+         class="key keypos-33"
+         id="g160">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect159" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text160">1</text>
+      </g>
+      <g
+         transform="translate(571, 166) rotate(-10.0)"
+         class="key keypos-34"
+         id="g161">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect160" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text161">2</text>
+      </g>
+      <g
+         transform="translate(628, 167) rotate(-10.0)"
+         class="key keypos-35"
+         id="g162">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect161" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text162">3</text>
+      </g>
+      <g
+         transform="translate(687, 180) rotate(-10.0)"
+         class="key keypos-36"
+         id="g163">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect162" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text163">:</text>
+      </g>
+      <g
+         transform="translate(744, 176) rotate(-10.0)"
+         class="key keypos-37"
+         id="g164">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect163" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text164">´</text>
+      </g>
+      <g
+         transform="translate(137, 228) rotate(10.0)"
+         class="key keypos-38"
+         id="g165">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect164" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text165">°</text>
+      </g>
+      <g
+         transform="translate(194, 227) rotate(10.0)"
+         class="key keypos-39"
+         id="g166">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect165" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text166">^</text>
+      </g>
+      <g
+         transform="translate(242, 275) rotate(10.0)"
+         class="key trans keypos-40"
+         id="g167">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect166" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text167">▽</text>
+      </g>
+      <g
+         transform="translate(297, 285) rotate(10.0)"
+         class="key trans keypos-41"
+         id="g168">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect167" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text168">▽</text>
+      </g>
+      <g
+         transform="translate(353, 295) rotate(10.0)"
+         class="key held keypos-42"
+         id="g169">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key held"
+           id="rect168" />
+      </g>
+      <g
+         transform="translate(423, 295) rotate(-10.0)"
+         class="key keypos-43"
+         id="g170">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect169" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text169">RET</text>
+      </g>
+      <g
+         transform="translate(478, 285) rotate(-10.0)"
+         class="key keypos-44"
+         id="g171">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect170" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text170">SPACE</text>
+        <a
+           href="#Navigation"
+           id="a171">
+          <text
+             x="0"
+             y="24"
+             class="key hold layer-activator"
+             id="text171"><tspan
+               style="font-size: 70%"
+               id="tspan170">Navigation</tspan></text>
+        </a>
+      </g>
+      <g
+         transform="translate(534, 275) rotate(-10.0)"
+         class="key trans keypos-45"
+         id="g172">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect171" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text172">▽</text>
+      </g>
+      <g
+         transform="translate(582, 227) rotate(-10.0)"
+         class="key keypos-46"
+         id="g173">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect172" />
+      </g>
+      <g
+         transform="translate(639, 228) rotate(-10.0)"
+         class="key trans keypos-47"
+         id="g174">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect173" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text173">▽</text>
+      </g>
+      <g
+         class="combo combopos-0"
+         id="g175">
+        <rect
+           rx="6"
+           ry="6"
+           x="566"
+           y="43"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect174" />
+        <text
+           x="580"
+           y="56"
+           class="combo tap"
+           id="text175"><tspan
+             x="580"
+             dy="-0.6em"
+             id="tspan174">DE</tspan><tspan
+             x="580"
+             dy="1.2em"
+             id="tspan175">MINUS</tspan></text>
+      </g>
+      <g
+         class="combo combopos-1"
+         id="g176">
+        <rect
+           rx="6"
+           ry="6"
+           x="236"
+           y="59"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect175" />
+        <text
+           x="250"
+           y="72"
+           class="combo tap"
+           id="text176">&amp;lambda</text>
+      </g>
+      <g
+         class="combo combopos-2"
+         id="g177">
+        <rect
+           rx="6"
+           ry="6"
+           x="182"
+           y="43"
+           width="28"
+           height="26"
+           class="combo"
+           id="rect176" />
+        <text
+           x="196"
+           y="56"
+           class="combo tap"
+           id="text177"><tspan
+             x="196"
+             dy="-0.6em"
+             id="tspan176">DE</tspan><tspan
+             x="196"
+             dy="1.2em"
+             id="tspan177">PRCNT</tspan></text>
+      </g>
+    </g>
+  </g>
+  <g
+     transform="translate(30, 1149)"
+     class="layer-Navigation"
+     id="g247">
+    <text
+       x="0"
+       y="28"
+       class="label"
+       id="Navigation">Navigation:</text>
+    <g
+       transform="translate(0, 56)"
+       id="g246">
+      <g
+         transform="translate(285, 32) rotate(10.0)"
+         class="key trans keypos-0"
+         id="g180">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect179" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text179">▽</text>
+      </g>
+      <g
+         transform="translate(491, 32) rotate(-10.0)"
+         class="key keypos-1"
+         id="g181">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect180" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text180">Ctl+F2</text>
+      </g>
+      <g
+         transform="translate(52, 65) rotate(10.0)"
+         class="key keypos-2"
+         id="g182">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect181" />
+      </g>
+      <g
+         transform="translate(108, 69) rotate(10.0)"
+         class="key keypos-3"
+         id="g184">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect182" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text184"><tspan
+             x="0"
+             dy="-1.2em"
+             id="tspan182">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan183">Build</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan184">Project</tspan></text>
+      </g>
+      <g
+         transform="translate(167, 57) rotate(10.0)"
+         class="key keypos-4"
+         id="g185">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect184" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text185">F7</text>
+      </g>
+      <g
+         transform="translate(224, 56) rotate(10.0)"
+         class="key keypos-5"
+         id="g186">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect185" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text186">F8</text>
+      </g>
+      <g
+         transform="translate(275, 88) rotate(10.0)"
+         class="key keypos-6"
+         id="g187">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect186" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text187">F9</text>
+      </g>
+      <g
+         transform="translate(330, 103) rotate(10.0)"
+         class="key keypos-7"
+         id="g188">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect187" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text188">F10</text>
+      </g>
+      <g
+         transform="translate(446, 103) rotate(-10.0)"
+         class="key keypos-8"
+         id="g189">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect188" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text189"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan188">Page</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan189">UP</tspan></text>
+      </g>
+      <g
+         transform="translate(501, 88) rotate(-10.0)"
+         class="key keypos-9"
+         id="g192">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect189" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text192"><tspan
+             x="0"
+             dy="-1.2em"
+             id="tspan190">Start</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan191">of</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan192">line</tspan></text>
+      </g>
+      <g
+         transform="translate(552, 56) rotate(-10.0)"
+         class="key keypos-10"
+         id="g193">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect192" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text193">↑</text>
+      </g>
+      <g
+         transform="translate(609, 57) rotate(-10.0)"
+         class="key keypos-11"
+         id="g195">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect193" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text195"><tspan
+             x="0"
+             dy="-1.2em"
+             id="tspan193">End</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan194">of</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan195">line</tspan></text>
+      </g>
+      <g
+         transform="translate(668, 69) rotate(-10.0)"
+         class="key keypos-12"
+         id="g197">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect195" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text197"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan196">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan197">Run</tspan></text>
+      </g>
+      <g
+         transform="translate(724, 65) rotate(-10.0)"
+         class="key keypos-13"
+         id="g199">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect197" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text199"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan198">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan199">Project</tspan></text>
+      </g>
+      <g
+         transform="translate(42, 120) rotate(10.0)"
+         class="key keypos-14"
+         id="g200">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect199" />
+      </g>
+      <g
+         transform="translate(98, 125) rotate(10.0)"
+         class="key keypos-15"
+         id="g202">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect200" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text202"><tspan
+             x="0"
+             dy="-1.2em"
+             id="tspan200">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan201">Maven</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan202">Update</tspan></text>
+      </g>
+      <g
+         transform="translate(157, 112) rotate(10.0)"
+         class="key keypos-16"
+         id="g204">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect202" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text203">F4</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text204">LCTRL</text>
+      </g>
+      <g
+         transform="translate(214, 111) rotate(10.0)"
+         class="key keypos-17"
+         id="g206">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect204" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text205">F5</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text206">LALT</text>
+      </g>
+      <g
+         transform="translate(266, 143) rotate(10.0)"
+         class="key keypos-18"
+         id="g208">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect206" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text207">F6</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text208">LGUI</text>
+      </g>
+      <g
+         transform="translate(320, 158) rotate(10.0)"
+         class="key keypos-19"
+         id="g209">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect208" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text209">F11</text>
+      </g>
+      <g
+         transform="translate(456, 158) rotate(-10.0)"
+         class="key keypos-20"
+         id="g210">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect209" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text210"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan209">Page</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan210">Down</tspan></text>
+      </g>
+      <g
+         transform="translate(510, 143) rotate(-10.0)"
+         class="key keypos-21"
+         id="g211">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect210" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text211">←</text>
+      </g>
+      <g
+         transform="translate(562, 111) rotate(-10.0)"
+         class="key keypos-22"
+         id="g212">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect211" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text212">↓</text>
+      </g>
+      <g
+         transform="translate(619, 112) rotate(-10.0)"
+         class="key keypos-23"
+         id="g213">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect212" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text213">→</text>
+      </g>
+      <g
+         transform="translate(678, 125) rotate(-10.0)"
+         class="key keypos-24"
+         id="g214">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect213" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text214"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan213">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan214">Console</tspan></text>
+      </g>
+      <g
+         transform="translate(734, 120) rotate(-10.0)"
+         class="key keypos-25"
+         id="g217">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect214" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text217"><tspan
+             x="0"
+             dy="-1.2em"
+             id="tspan215">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan216">Next</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan217">Error</tspan></text>
+      </g>
+      <g
+         transform="translate(32, 176) rotate(10.0)"
+         class="key keypos-26"
+         id="g218">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect217" />
+      </g>
+      <g
+         transform="translate(89, 180) rotate(10.0)"
+         class="key keypos-27"
+         id="g219">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect218" />
+      </g>
+      <g
+         transform="translate(148, 167) rotate(10.0)"
+         class="key keypos-28"
+         id="g220">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect219" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text219">F1</text>
+      </g>
+      <g
+         transform="translate(205, 166) rotate(10.0)"
+         class="key keypos-29"
+         id="g221">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect220" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text220">F2</text>
+      </g>
+      <g
+         transform="translate(256, 198) rotate(10.0)"
+         class="key keypos-30"
+         id="g222">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect221" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text221">F3</text>
+      </g>
+      <g
+         transform="translate(310, 213) rotate(10.0)"
+         class="key keypos-31"
+         id="g223">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect222" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text222">F12</text>
+      </g>
+      <g
+         transform="translate(466, 213) rotate(-10.0)"
+         class="key keypos-32"
+         id="g224">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect223" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text224"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan223">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan224">Back</tspan></text>
+      </g>
+      <g
+         transform="translate(520, 198) rotate(-10.0)"
+         class="key keypos-33"
+         id="g227">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect224" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text227"><tspan
+             x="0"
+             dy="-1.2em"
+             style="font-size: 78%"
+             id="tspan225">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             style="font-size: 78%"
+             id="tspan226">Expand</tspan><tspan
+             x="0"
+             dy="1.2em"
+             style="font-size: 78%"
+             id="tspan227">Selection</tspan></text>
+      </g>
+      <g
+         transform="translate(571, 166) rotate(-10.0)"
+         class="key keypos-34"
+         id="g230">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect227" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text230"><tspan
+             x="0"
+             dy="-1.2em"
+             style="font-size: 78%"
+             id="tspan228">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             style="font-size: 78%"
+             id="tspan229">Shrink</tspan><tspan
+             x="0"
+             dy="1.2em"
+             style="font-size: 78%"
+             id="tspan230">Selection</tspan></text>
+      </g>
+      <g
+         transform="translate(628, 167) rotate(-10.0)"
+         class="key keypos-35"
+         id="g231">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect230" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text231">DEL</text>
+      </g>
+      <g
+         transform="translate(687, 180) rotate(-10.0)"
+         class="key keypos-36"
+         id="g232">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect231" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text232"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan231">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan232">Stop</tspan></text>
+      </g>
+      <g
+         transform="translate(744, 176) rotate(-10.0)"
+         class="key keypos-37"
+         id="g235">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect232" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text235"><tspan
+             x="0"
+             dy="-1.2em"
+             id="tspan233">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan234">Commit/</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan235">Diff</tspan></text>
+      </g>
+      <g
+         transform="translate(137, 228) rotate(10.0)"
+         class="key keypos-38"
+         id="g236">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect235" />
+      </g>
+      <g
+         transform="translate(194, 227) rotate(10.0)"
+         class="key trans keypos-39"
+         id="g237">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect236" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text236">▽</text>
+      </g>
+      <g
+         transform="translate(242, 275) rotate(10.0)"
+         class="key trans keypos-40"
+         id="g238">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect237" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text237">▽</text>
+      </g>
+      <g
+         transform="translate(297, 285) rotate(10.0)"
+         class="key trans keypos-41"
+         id="g239">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect238" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text238">▽</text>
+      </g>
+      <g
+         transform="translate(353, 295) rotate(10.0)"
+         class="key trans keypos-42"
+         id="g240">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect239" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text239">▽</text>
+      </g>
+      <g
+         transform="translate(423, 295) rotate(-10.0)"
+         class="key trans keypos-43"
+         id="g241">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect240" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text240">▽</text>
+      </g>
+      <g
+         transform="translate(478, 285) rotate(-10.0)"
+         class="key held keypos-44"
+         id="g242">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key held"
+           id="rect241" />
+      </g>
+      <g
+         transform="translate(534, 275) rotate(-10.0)"
+         class="key trans keypos-45"
+         id="g243">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect242" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text242">▽</text>
+      </g>
+      <g
+         transform="translate(582, 227) rotate(-10.0)"
+         class="key trans keypos-46"
+         id="g244">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key trans"
+           id="rect243" />
+        <text
+           x="0"
+           y="0"
+           class="key trans tap"
+           id="text243">▽</text>
+      </g>
+      <g
+         transform="translate(639, 228) rotate(-10.0)"
+         class="key keypos-47"
+         id="g245">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect244" />
+      </g>
+    </g>
+  </g>
+  <g
+     transform="translate(30, 1532)"
+     class="layer-Shortcuts"
+     id="g307">
+    <text
+       x="0"
+       y="28"
+       class="label"
+       id="Shortcuts">Shortcuts:</text>
+    <g
+       transform="translate(0, 56)"
+       id="g306">
+      <g
+         transform="translate(285, 32) rotate(10.0)"
+         class="key keypos-0"
+         id="g248">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect247" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text248"><tspan
+             x="0"
+             dy="-0.6em"
+             style="font-size: 78%"
+             id="tspan247">&amp;am_macro</tspan><tspan
+             x="0"
+             dy="1.2em"
+             style="font-size: 78%"
+             id="tspan248">L</tspan></text>
+      </g>
+      <g
+         transform="translate(491, 32) rotate(-10.0)"
+         class="key keypos-1"
+         id="g249">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect248" />
+      </g>
+      <g
+         transform="translate(52, 65) rotate(10.0)"
+         class="key keypos-2"
+         id="g250">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect249" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text250"><tspan
+             x="0"
+             dy="-0.6em"
+             style="font-size: 78%"
+             id="tspan249">&amp;am_macro</tspan><tspan
+             x="0"
+             dy="1.2em"
+             style="font-size: 78%"
+             id="tspan250">D</tspan></text>
+      </g>
+      <g
+         transform="translate(108, 69) rotate(10.0)"
+         class="key keypos-3"
+         id="g251">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect250" />
+      </g>
+      <g
+         transform="translate(167, 57) rotate(10.0)"
+         class="key keypos-4"
+         id="g252">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect251" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text252"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan251">Tab</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan252">left</tspan></text>
+      </g>
+      <g
+         transform="translate(224, 56) rotate(10.0)"
+         class="key keypos-5"
+         id="g254">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect252" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text254"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan253">Tab</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan254">right</tspan></text>
+      </g>
+      <g
+         transform="translate(275, 88) rotate(10.0)"
+         class="key keypos-6"
+         id="g256">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect254" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text256"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan255">New</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan256">Tab</tspan></text>
+      </g>
+      <g
+         transform="translate(330, 103) rotate(10.0)"
+         class="key keypos-7"
+         id="g258">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect256" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text258"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan257">Close</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan258">Tab</tspan></text>
+      </g>
+      <g
+         transform="translate(446, 103) rotate(-10.0)"
+         class="key keypos-8"
+         id="g260">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect258" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text260"><tspan
+             x="0"
+             dy="-0.6em"
+             style="font-size: 70%"
+             id="tspan259">Brightness</tspan><tspan
+             x="0"
+             dy="1.2em"
+             style="font-size: 70%"
+             id="tspan260">+</tspan></text>
+      </g>
+      <g
+         transform="translate(501, 88) rotate(-10.0)"
+         class="key keypos-9"
+         id="g261">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect260" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text261">Volume+</text>
+      </g>
+      <g
+         transform="translate(552, 56) rotate(-10.0)"
+         class="key keypos-10"
+         id="g262">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect261" />
+      </g>
+      <g
+         transform="translate(609, 57) rotate(-10.0)"
+         class="key keypos-11"
+         id="g263">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect262" />
+      </g>
+      <g
+         transform="translate(668, 69) rotate(-10.0)"
+         class="key keypos-12"
+         id="g264">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect263" />
+      </g>
+      <g
+         transform="translate(724, 65) rotate(-10.0)"
+         class="key keypos-13"
+         id="g265">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect264" />
+      </g>
+      <g
+         transform="translate(42, 120) rotate(10.0)"
+         class="key keypos-14"
+         id="g266">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect265" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text266"><tspan
+             x="0"
+             dy="-0.6em"
+             style="font-size: 78%"
+             id="tspan265">&amp;am_macro</tspan><tspan
+             x="0"
+             dy="1.2em"
+             style="font-size: 78%"
+             id="tspan266">M</tspan></text>
+      </g>
+      <g
+         transform="translate(98, 125) rotate(10.0)"
+         class="key held keypos-15"
+         id="g267">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key held"
+           id="rect266" />
+      </g>
+      <g
+         transform="translate(157, 112) rotate(10.0)"
+         class="key keypos-16"
+         id="g268">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect267" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text267">Reload</text>
+      </g>
+      <g
+         transform="translate(214, 111) rotate(10.0)"
+         class="key keypos-17"
+         id="g269">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect268" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text268">Save</text>
+      </g>
+      <g
+         transform="translate(266, 143) rotate(10.0)"
+         class="key keypos-18"
+         id="g270">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect269" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text269">Undo</text>
+      </g>
+      <g
+         transform="translate(320, 158) rotate(10.0)"
+         class="key keypos-19"
+         id="g271">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect270" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text270">Redo</text>
+      </g>
+      <g
+         transform="translate(456, 158) rotate(-10.0)"
+         class="key keypos-20"
+         id="g272">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect271" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text272"><tspan
+             x="0"
+             dy="-0.6em"
+             style="font-size: 70%"
+             id="tspan271">Brightness</tspan><tspan
+             x="0"
+             dy="1.2em"
+             style="font-size: 70%"
+             id="tspan272">-</tspan></text>
+      </g>
+      <g
+         transform="translate(510, 143) rotate(-10.0)"
+         class="key keypos-21"
+         id="g273">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect272" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text273">Volume-</text>
+      </g>
+      <g
+         transform="translate(562, 111) rotate(-10.0)"
+         class="key keypos-22"
+         id="g274">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect273" />
+      </g>
+      <g
+         transform="translate(619, 112) rotate(-10.0)"
+         class="key keypos-23"
+         id="g275">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect274" />
+      </g>
+      <g
+         transform="translate(678, 125) rotate(-10.0)"
+         class="key keypos-24"
+         id="g276">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect275" />
+      </g>
+      <g
+         transform="translate(734, 120) rotate(-10.0)"
+         class="key keypos-25"
+         id="g277">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect276" />
+      </g>
+      <g
+         transform="translate(32, 176) rotate(10.0)"
+         class="key keypos-26"
+         id="g278">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect277" />
+      </g>
+      <g
+         transform="translate(89, 180) rotate(10.0)"
+         class="key keypos-27"
+         id="g279">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect278" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text279"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan278">ON</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan279">Eraser</tspan></text>
+      </g>
+      <g
+         transform="translate(148, 167) rotate(10.0)"
+         class="key keypos-28"
+         id="g281">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect279" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text281"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan280">ON</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan281">Lasso</tspan></text>
+      </g>
+      <g
+         transform="translate(205, 166) rotate(10.0)"
+         class="key keypos-29"
+         id="g283">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect281" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text283"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan282">F2</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan283">Rename</tspan></text>
+      </g>
+      <g
+         transform="translate(256, 198) rotate(10.0)"
+         class="key keypos-30"
+         id="g285">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect283" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text285"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan284">ON</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan285">Pen</tspan></text>
+      </g>
+      <g
+         transform="translate(310, 213) rotate(10.0)"
+         class="key keypos-31"
+         id="g288">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect285" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text288"><tspan
+             x="0"
+             dy="-1.2em"
+             id="tspan286">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan287">Del</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan288">line</tspan></text>
+      </g>
+      <g
+         transform="translate(466, 213) rotate(-10.0)"
+         class="key keypos-32"
+         id="g289">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect288" />
+      </g>
+      <g
+         transform="translate(520, 198) rotate(-10.0)"
+         class="key keypos-33"
+         id="g290">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect289" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text289">Volume0</text>
+      </g>
+      <g
+         transform="translate(571, 166) rotate(-10.0)"
+         class="key keypos-34"
+         id="g291">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect290" />
+      </g>
+      <g
+         transform="translate(628, 167) rotate(-10.0)"
+         class="key keypos-35"
+         id="g292">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect291" />
+      </g>
+      <g
+         transform="translate(687, 180) rotate(-10.0)"
+         class="key keypos-36"
+         id="g293">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect292" />
+      </g>
+      <g
+         transform="translate(744, 176) rotate(-10.0)"
+         class="key keypos-37"
+         id="g294">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect293" />
+      </g>
+      <g
+         transform="translate(137, 228) rotate(10.0)"
+         class="key keypos-38"
+         id="g295">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect294" />
+      </g>
+      <g
+         transform="translate(194, 227) rotate(10.0)"
+         class="key keypos-39"
+         id="g296">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect295" />
+      </g>
+      <g
+         transform="translate(242, 275) rotate(10.0)"
+         class="key keypos-40"
+         id="g297">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect296" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text297"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan296">Select</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan297">All</tspan></text>
+      </g>
+      <g
+         transform="translate(297, 285) rotate(10.0)"
+         class="key keypos-41"
+         id="g298">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect297" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text298">Find</text>
+      </g>
+      <g
+         transform="translate(353, 295) rotate(10.0)"
+         class="key keypos-42"
+         id="g300">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect298" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text300"><tspan
+             x="0"
+             dy="-1.2em"
+             id="tspan298">IJ</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan299">Find</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan300">All</tspan></text>
+      </g>
+      <g
+         transform="translate(423, 295) rotate(-10.0)"
+         class="key keypos-43"
+         id="g301">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect300" />
+      </g>
+      <g
+         transform="translate(478, 285) rotate(-10.0)"
+         class="key keypos-44"
+         id="g302">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect301" />
+      </g>
+      <g
+         transform="translate(534, 275) rotate(-10.0)"
+         class="key keypos-45"
+         id="g303">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect302" />
+      </g>
+      <g
+         transform="translate(582, 227) rotate(-10.0)"
+         class="key keypos-46"
+         id="g304">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect303" />
+      </g>
+      <g
+         transform="translate(639, 228) rotate(-10.0)"
+         class="key keypos-47"
+         id="g305">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect304" />
+      </g>
+    </g>
+  </g>
+  <g
+     transform="translate(30, 1915)"
+     class="layer-Root"
+     id="g358">
+    <text
+       x="0"
+       y="28"
+       class="label"
+       id="Root">Root:</text>
+    <g
+       transform="translate(0, 56)"
+       id="g357">
+      <g
+         transform="translate(285, 32) rotate(10.0)"
+         class="key keypos-0"
+         id="g308">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect307" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text307"><tspan
+             style="font-size: 64%"
+             id="tspan307">&amp;bootloader</tspan></text>
+      </g>
+      <g
+         transform="translate(491, 32) rotate(-10.0)"
+         class="key keypos-1"
+         id="g309">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect308" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text308"><tspan
+             style="font-size: 64%"
+             id="tspan308">&amp;studio_un…</tspan></text>
+      </g>
+      <g
+         transform="translate(52, 65) rotate(10.0)"
+         class="key keypos-2"
+         id="g310">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect309" />
+        <a
+           href="#EnDeu"
+           id="a309">
+          <text
+             x="0"
+             y="0"
+             class="key tap layer-activator"
+             id="text309">EnDeu</text>
+        </a>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text310">toggle</text>
+      </g>
+      <g
+         transform="translate(108, 69) rotate(10.0)"
+         class="key keypos-3"
+         id="g311">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect310" />
+      </g>
+      <g
+         transform="translate(167, 57) rotate(10.0)"
+         class="key keypos-4"
+         id="g312">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect311" />
+      </g>
+      <g
+         transform="translate(224, 56) rotate(10.0)"
+         class="key keypos-5"
+         id="g313">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect312" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text312">BT</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text313">0</text>
+      </g>
+      <g
+         transform="translate(275, 88) rotate(10.0)"
+         class="key keypos-6"
+         id="g314">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect313" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text314"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan313">Output</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan314">USB</tspan></text>
+      </g>
+      <g
+         transform="translate(330, 103) rotate(10.0)"
+         class="key keypos-7"
+         id="g316">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect314" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text316"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan315">Output</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan316">BT</tspan></text>
+      </g>
+      <g
+         transform="translate(446, 103) rotate(-10.0)"
+         class="key keypos-8"
+         id="g317">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect316" />
+      </g>
+      <g
+         transform="translate(501, 88) rotate(-10.0)"
+         class="key keypos-9"
+         id="g318">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect317" />
+      </g>
+      <g
+         transform="translate(552, 56) rotate(-10.0)"
+         class="key keypos-10"
+         id="g319">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect318" />
+      </g>
+      <g
+         transform="translate(609, 57) rotate(-10.0)"
+         class="key keypos-11"
+         id="g320">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect319" />
+      </g>
+      <g
+         transform="translate(668, 69) rotate(-10.0)"
+         class="key keypos-12"
+         id="g321">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect320" />
+      </g>
+      <g
+         transform="translate(724, 65) rotate(-10.0)"
+         class="key keypos-13"
+         id="g322">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect321" />
+      </g>
+      <g
+         transform="translate(42, 120) rotate(10.0)"
+         class="key keypos-14"
+         id="g323">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect322" />
+        <a
+           href="#Playground"
+           id="a322">
+          <text
+             x="0"
+             y="0"
+             class="key tap layer-activator"
+             id="text322"><tspan
+               style="font-size: 70%"
+               id="tspan322">Playground</tspan></text>
+        </a>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text323">toggle</text>
+      </g>
+      <g
+         transform="translate(98, 125) rotate(10.0)"
+         class="key keypos-15"
+         id="g324">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect323" />
+      </g>
+      <g
+         transform="translate(157, 112) rotate(10.0)"
+         class="key keypos-16"
+         id="g325">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect324" />
+      </g>
+      <g
+         transform="translate(214, 111) rotate(10.0)"
+         class="key keypos-17"
+         id="g326">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect325" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text325">BT</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text326">1</text>
+      </g>
+      <g
+         transform="translate(266, 143) rotate(10.0)"
+         class="key keypos-18"
+         id="g327">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect326" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text327">X</text>
+      </g>
+      <g
+         transform="translate(320, 158) rotate(10.0)"
+         class="key keypos-19"
+         id="g328">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect327" />
+      </g>
+      <g
+         transform="translate(456, 158) rotate(-10.0)"
+         class="key keypos-20"
+         id="g329">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect328" />
+      </g>
+      <g
+         transform="translate(510, 143) rotate(-10.0)"
+         class="key keypos-21"
+         id="g330">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect329" />
+      </g>
+      <g
+         transform="translate(562, 111) rotate(-10.0)"
+         class="key keypos-22"
+         id="g331">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect330" />
+      </g>
+      <g
+         transform="translate(619, 112) rotate(-10.0)"
+         class="key keypos-23"
+         id="g332">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect331" />
+      </g>
+      <g
+         transform="translate(678, 125) rotate(-10.0)"
+         class="key keypos-24"
+         id="g333">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect332" />
+      </g>
+      <g
+         transform="translate(734, 120) rotate(-10.0)"
+         class="key keypos-25"
+         id="g334">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect333" />
+      </g>
+      <g
+         transform="translate(32, 176) rotate(10.0)"
+         class="key keypos-26"
+         id="g335">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect334" />
+      </g>
+      <g
+         transform="translate(89, 180) rotate(10.0)"
+         class="key keypos-27"
+         id="g336">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect335" />
+      </g>
+      <g
+         transform="translate(148, 167) rotate(10.0)"
+         class="key keypos-28"
+         id="g337">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect336" />
+      </g>
+      <g
+         transform="translate(205, 166) rotate(10.0)"
+         class="key keypos-29"
+         id="g338">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect337" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text337">BT</text>
+        <text
+           x="0"
+           y="24"
+           class="key hold"
+           id="text338">2</text>
+      </g>
+      <g
+         transform="translate(256, 198) rotate(10.0)"
+         class="key keypos-30"
+         id="g339">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect338" />
+      </g>
+      <g
+         transform="translate(310, 213) rotate(10.0)"
+         class="key keypos-31"
+         id="g340">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect339" />
+      </g>
+      <g
+         transform="translate(466, 213) rotate(-10.0)"
+         class="key keypos-32"
+         id="g341">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect340" />
+      </g>
+      <g
+         transform="translate(520, 198) rotate(-10.0)"
+         class="key keypos-33"
+         id="g342">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect341" />
+      </g>
+      <g
+         transform="translate(571, 166) rotate(-10.0)"
+         class="key keypos-34"
+         id="g343">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect342" />
+      </g>
+      <g
+         transform="translate(628, 167) rotate(-10.0)"
+         class="key keypos-35"
+         id="g344">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect343" />
+      </g>
+      <g
+         transform="translate(687, 180) rotate(-10.0)"
+         class="key keypos-36"
+         id="g345">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect344" />
+      </g>
+      <g
+         transform="translate(744, 176) rotate(-10.0)"
+         class="key keypos-37"
+         id="g346">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect345" />
+      </g>
+      <g
+         transform="translate(137, 228) rotate(10.0)"
+         class="key keypos-38"
+         id="g347">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect346" />
+      </g>
+      <g
+         transform="translate(194, 227) rotate(10.0)"
+         class="key keypos-39"
+         id="g348">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect347" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text348"><tspan
+             x="0"
+             dy="-0.6em"
+             id="tspan347">BT</tspan><tspan
+             x="0"
+             dy="1.2em"
+             id="tspan348">CLR</tspan></text>
+      </g>
+      <g
+         transform="translate(242, 275) rotate(10.0)"
+         class="key keypos-40"
+         id="g349">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect348" />
+      </g>
+      <g
+         transform="translate(297, 285) rotate(10.0)"
+         class="key keypos-41"
+         id="g350">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect349" />
+      </g>
+      <g
+         transform="translate(353, 295) rotate(10.0)"
+         class="key keypos-42"
+         id="g351">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect350" />
+      </g>
+      <g
+         transform="translate(423, 295) rotate(-10.0)"
+         class="key keypos-43"
+         id="g352">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect351" />
+        <text
+           x="0"
+           y="0"
+           class="key tap"
+           id="text351"><tspan
+             style="font-size: 64%"
+             id="tspan351">&amp;studio_un…</tspan></text>
+      </g>
+      <g
+         transform="translate(478, 285) rotate(-10.0)"
+         class="key keypos-44"
+         id="g353">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect352" />
+      </g>
+      <g
+         transform="translate(534, 275) rotate(-10.0)"
+         class="key keypos-45"
+         id="g354">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect353" />
+      </g>
+      <g
+         transform="translate(582, 227) rotate(-10.0)"
+         class="key held keypos-46"
+         id="g355">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key held"
+           id="rect354" />
+      </g>
+      <g
+         transform="translate(639, 228) rotate(-10.0)"
+         class="key keypos-47"
+         id="g356">
+        <rect
+           rx="6"
+           ry="6"
+           x="-26"
+           y="-26"
+           width="52"
+           height="52"
+           class="key"
+           id="rect355" />
+      </g>
+    </g>
+  </g>
+</svg>

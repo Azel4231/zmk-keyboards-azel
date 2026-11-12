@@ -3,7 +3,65 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/outputs.h>
 #include "keys_de.h"
-#include "key-labels.h"
+
+// inline "key-labels.h" for keymap-drawer
+#define LN2 0
+
+#define LT6 2
+#define LT5 3
+#define LT4 4
+#define LT3 5
+#define LT2 6
+#define LT1 7
+
+#define LM6 14
+#define LM5 15
+#define LM4 16
+#define LM3 17
+#define LM2 18
+#define LM1 19
+
+#define LB6 26
+#define LB5 27
+#define LB4 28
+#define LB3 29
+#define LB2 30
+#define LB1 31
+
+#define LH4 38
+#define LH3 39
+#define LH2 40
+#define LH1 41
+#define LH0 42
+
+#define RN2 1
+
+#define RT1 8
+#define RT2 9
+#define RT3 10
+#define RT4 11
+#define RT5 12
+#define RT6 13
+
+#define RM1 20
+#define RM2 21
+#define RM3 22
+#define RM4 23
+#define RM5 24
+#define RM6 25
+
+#define RB1 32
+#define RB2 33
+#define RB3 34
+#define RB4 35
+#define RB5 36
+#define RB6 37
+
+#define RH0 43
+#define RH1 44
+#define RH2 45
+#define RH3 46
+#define RH4 47
 
 #define KEYS_L LN2 LT1 LT2 LT3 LT4 LT5 LT6 LM1 LM2 LM3 LM4 LM5 LM6 LB1 LB2 LB3 LB4 LB5 LB6  // left hand
 #define KEYS_R RN2 RT1 RT2 RT3 RT4 RT5 RT6 RM1 RM2 RM3 RM4 RM5 RM6 RB1 RB2 RB3 RB4 RB5 RB6  // right hand
@@ -112,7 +170,7 @@
 #define ON_ERASER       &kp LG(LA(E))
 #define ON_MARKER       &kp LG(LS(H))
 #define ON_TEXT         &kp LG(LA(T))
-#define ON_LASSO        &kp LG(LA(LC(T)))
+#define ON_LASSO        &kp LG(LA(LC(L)))
 
 
 #define ENDEU    0

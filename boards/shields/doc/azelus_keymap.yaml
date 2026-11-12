@@ -1,0 +1,422 @@
+layout: {zmk_keyboard: azelus}
+layers:
+  EnDeu:
+  - {t: ESC, h: VOICE COMMAND}
+  - '/'
+  - ';'
+  - Q
+  - 'Ä'
+  - O
+  - U
+  - DE Y
+  - V
+  - D
+  - C
+  - L
+  - F
+  - J
+  - {t: TAB, h: DE GRAVE}
+  - {t: H, h: Shortcuts}
+  - {t: A, h: LCTRL}
+  - {t: E, h: LALT}
+  - {t: I, h: LGUI}
+  - .
+  - G
+  - {t: T, h: LGUI}
+  - {t: N, h: LALT}
+  - {t: R, h: LCTRL}
+  - S
+  - BACKSPACE
+  - "'"
+  - K
+  - X
+  - ','
+  - Ü
+  - Ö
+  - B
+  - P
+  - M
+  - W
+  - DE Z
+  - ß
+  - {t: Playground, h: toggle}
+  - DEL
+  - LGUI
+  - LSHFT
+  - Symbols
+  - RET
+  - {t: SPACE, h: Navigation}
+  - ''
+  - Root
+  - '&switch_and_mute'
+  Playground:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Symbols:
+  - DE PIPE M
+  - {t: ▽, type: trans}
+  - '&'
+  - '@'
+  - '"'
+  - '$'
+  - '{'
+  - '}'
+  - '*'
+  - '7'
+  - '8'
+  - '9'
+  - '+'
+  - '~'
+  - '#'
+  - '!'
+  - '='
+  - '0'
+  - '('
+  - ')'
+  - ','
+  - '4'
+  - '5'
+  - '6'
+  - .
+  - {t: ▽, type: trans}
+  - '€'
+  - '?'
+  - '<'
+  - '>'
+  - '['
+  - ']'
+  - "\\"
+  - '1'
+  - '2'
+  - '3'
+  - ':'
+  - '´' 
+  - '°'
+  - '^'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - RET
+  - {t: SPACE, h: Navigation}
+  - {t: ▽, type: trans}
+  - ''
+  - {t: ▽, type: trans}
+  Navigation:
+  - {t: ▽, type: trans}
+  - Ctl+F2
+  - ''
+  - IJ Build Project
+  - F7
+  - F8
+  - F9
+  - F10
+  - Page UP
+  - Start of line
+  - '↑'
+  - End of line
+  - IJ Run
+  - IJ Project
+  - ''
+  - IJ Maven Update
+  - {t: F4, h: LCTRL}
+  - {t: F5, h: LALT}
+  - {t: F6, h: LGUI}
+  - F11
+  - Page Down
+  - ←
+  - ↓
+  - →
+  - IJ Console
+  - IJ Next Error
+  - ''
+  - ''
+  - F1
+  - F2
+  - F3
+  - F12
+  - IJ Back
+  - IJ Expand Selection
+  - IJ Shrink Selection
+  - DEL
+  - IJ Stop
+  - IJ Commit/Diff
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''
+  Shortcuts:
+  - '&am_macro L'
+  - ''
+  - '&am_macro D'
+  - ''
+  - Tab left
+  - Tab right
+  - New Tab
+  - Close Tab
+  - Brightness+
+  - Volume+
+  - ''
+  - ''
+  - ''
+  - ''
+  - '&am_macro M'
+  - {type: held}
+  - Reload
+  - Save
+  - Undo
+  - Redo
+  - Brightness-
+  - Volume-
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ON Eraser
+  - ON Lasso
+  - F2 Rename
+  - ON Pen
+  - IJ Del line
+  - ''
+  - Volume0
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Select All
+  - Find
+  - IJ Find All
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  Root:
+  - '&bootloader'
+  - '&studio_unlock'
+  - {t: EnDeu, h: toggle}
+  - ''
+  - ''
+  - {t: BT, h: '0'}
+  - Output USB
+  - Output BT
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: Playground, h: toggle}
+  - ''
+  - ''
+  - {t: BT, h: '1'}
+  - X
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: BT, h: '2'}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - BT CLR
+  - ''
+  - ''
+  - ''
+  - '&studio_unlock'
+  - ''
+  - ''
+  - {type: held}
+  - ''
+  Misc:
+  - ''
+  - ''
+  - ''
+  - DE GRAVE
+  - DE LT M
+  - DE GT M
+  - DE MINUS
+  - DE PIPE M
+  - DE CARET M
+  - DE LBRC M
+  - DE RBRC M
+  - DE DLLR
+  - DE APOS
+  - ''
+  - ''
+  - DE EXCL
+  - DE ASTRK
+  - KP SLASH
+  - DE EQUAL
+  - DE AMPS
+  - DE POUND
+  - DE LPAR
+  - DE RPAR
+  - DE SEMI
+  - DE DQT
+  - ''
+  - ''
+  - DE TILDE M
+  - DE PLUS
+  - DE LBKT M
+  - DE RBKT M
+  - DE PRCNT
+  - DE AT M
+  - DE COLON
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - DE DEG M
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: SPACE, h: Navigation}
+  - ''
+  - ''
+  - ''
+  Misc2:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+combos:
+- p: [9, 10]
+  k: '&bullet_point'
+  l: [EnDeu, Playground]
+- p: [10, 11]
+  k: DE MINUS
+  l: [EnDeu, Playground, Symbols]
+- p: [34, 35]
+  k: UNDERSCORE
+  l: [EnDeu, Playground]
+- p: [5, 6]
+  k: '&vim_x'
+  l: [EnDeu, Playground]
+- p: [28, 27]
+  k: Gui+X
+  l: [EnDeu, Playground]
+- p: [29, 28]
+  k: Gui+C
+  l: [EnDeu, Playground]
+- p: [30, 29]
+  k: Gui+V
+  l: [EnDeu, Playground]
+- p: [5, 6]
+  k: '&lambda'
+  l: [Symbols]
+- p: [4, 5]
+  k: DE PRCNT
+  l: [Symbols]
