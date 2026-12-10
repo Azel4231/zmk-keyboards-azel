@@ -11,7 +11,8 @@ else
 fi
 
 # Build with ZMK Studio settings.
-west build -s app -p -b "$BOARD" -S studio-rpc-usb-uart -- -DZMK_CONFIG=/tmp/zmk-config/config -DSHIELD=$1 -DZMK_EXTRA_MODULES=/workspaces/zmk-modules -DCONFIG_ZMK_STUDIO=y
+# Build dir on local container fs: the sshfs mount does not support reading symlinks (Zephyr syscalls_links).
+west build -s app -d /tmp/zmk-build -p -b "$BOARD" -S studio-rpc-usb-uart -- -DZMK_CONFIG=/tmp/zmk-config/config -DSHIELD=$1 -DZMK_EXTRA_MODULES=/workspaces/zmk-modules -DCONFIG_ZMK_STUDIO=y
 # copy compiled firmware to the docker volume to transfer to the host machine
-cp build/zephyr/zmk.uf2 /workspaces/zmk-modules/output
+cp /tmp/zmk-build/zephyr/zmk.uf2 /workspaces/zmk-modules/output
 cd /
