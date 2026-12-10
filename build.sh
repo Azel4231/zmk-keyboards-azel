@@ -7,7 +7,8 @@ cd /IdeaProjects/zmk
 if [[ "$1" == azelus6* ]]; then
   BOARD=seeeduino_xiao_ble
 else
-  BOARD=nice_nano
+  # required for &bootloader to work with ZMK 4.0+
+  BOARD=nice_nano//zmk
 fi
 
 # Build with ZMK Studio settings.
