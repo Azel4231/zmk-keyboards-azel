@@ -97,7 +97,7 @@
             flavor = "balanced";
             tapping-term-ms = <280>;
             require-prior-idle-ms = <150>;
-            hold-trigger-key-positions = <KEYS_R THUMBS LM6>;  // trigger modifier immediately when LM6 is pressed, even though it's on the same hand. Enables one-handed Command+Tab (LM6 = Tab)
+            hold-trigger-key-positions = <KEYS_R THUMBS>;
             hold-trigger-on-release;
             #binding-cells = <2>;
             bindings = <&kp>, <&kp>;
@@ -173,7 +173,7 @@
 #define ON_LASSO        &kp LG(LA(LC(L)))
 
 
-#define ENDEU    0
+#define ENDEU     0
 #define PLAYGR    1
 #define SYM_NUM   2
 #define NAV       3
@@ -203,7 +203,7 @@
 &kp DE_SEMI        &kp Q               &kp DE_A_UMLAUT   &kp O            &kp U                    &kp DE_Y                                       &kp V             &kp D               &kp C          &kp L         &kp F       &kp J
 &mt DE_GRAVE TAB   &lt SHORTCUTS H     &hml LCTRL A      &hml LALT E      &hml LGUI I              &kp DOT                                        &kp G             &hmr LGUI T         &hmr LALT N    &hmr LCTRL R  &kp S       &kp BACKSPACE
 &kp DE_APOS        &kp K               &kp X             &kp COMMA        &kp DE_U_UMLAUT          &kp DE_O_UMLAUT                                &kp B             &kp P               &kp M          &kp W         &kp DE_Z    &kp DE_SZ
-                                       &to PLAYGR        &kp DEL          &kp LGUI                 &kp LSHFT        &mo SYM_NUM        &kp RET    SPACE_NAV         xxxx                &mo ROOT       MUTE_MIC
+                                       xxxx              &kp DEL          &kp LGUI                 &kp LSHFT        &mo SYM_NUM        &kp RET    SPACE_NAV         xxxx                &mo ROOT       MUTE_MIC
 
             >;
             display-name = "EnDeu";
@@ -360,7 +360,7 @@ xxxx   &kp DE_TILDE_M   &kp DE_PLUS     &kp DE_LBKT_M     &kp DE_RBKT_M    &kp D
         COMBO(cb_endeu_hyphen,          RT3 RT4,    &kp DE_MINUS,       ENDEU  PLAYGR           SYM_NUM)
 
         COMBO(cb_underscore,            RB3 RB4,    &kp LS(DE_MINUS),   ENDEU  PLAYGR                  )
-        COMBO(cb_vim_wq,                LT3 LT2,    &vim_x,             ENDEU  PLAYGR                  )  // types "Esc :x" for vim
+        VOMBO(cb_vim_wq,                LT2 LM2,    &vim_x,             ENDEU  PLAYGR                  )
 
 /* Combos for switching base layers:
         COMBO(cb_endeu,                 LT6 LT5,    &to ENDEU,          ENDEU  PLAYGR                  )
@@ -371,7 +371,7 @@ xxxx   &kp DE_TILDE_M   &kp DE_PLUS     &kp DE_LBKT_M     &kp DE_RBKT_M    &kp D
         COMBO(cb_copy,                  LB3 LB4,    COPY,               ENDEU  PLAYGR                  )
         COMBO(cb_paste,                 LB2 LB3,    PASTE,              ENDEU  PLAYGR                  )
 
-        COMBO(cb_lambda,                LT3 LT2,    &lambda,                                    SYM_NUM)  // types "->", e.g. for lambda syntax in Java
+        COMBO(cb_lambda,                LT3 LT2,    &lambda,            ENDEU  PLAYGR                  )
         COMBO(cb_sym_percent,           LT4 LT3,    &kp DE_PRCNT,                               SYM_NUM)
 
 
@@ -392,6 +392,7 @@ xxxx   &kp DE_TILDE_M   &kp DE_PLUS     &kp DE_LBKT_M     &kp DE_RBKT_M    &kp D
                     ;
             };
             lambda: x_Lambda {
+                // types "->"
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
                 bindings
@@ -412,6 +413,7 @@ xxxx   &kp DE_TILDE_M   &kp DE_PLUS     &kp DE_LBKT_M     &kp DE_RBKT_M    &kp D
                     ;
             };
             vim_x: x_Vim_WQ {
+                // types "Esc :x" for vim
                 compatible = "zmk,behavior-macro";
                 #binding-cells = <0>;
                 bindings
